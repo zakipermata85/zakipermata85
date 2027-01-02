@@ -1,21 +1,21 @@
-# Hi, zakipermata85 here 👋
+# Hi, Zaki Permata here 👋
 
-Open-source contributor, coffee drinker, and serial side-project starter — still learning in public. Based in Pontianak.
+Open-source contributor, coffee drinker, and serial side-project starter — still learning in public. Based in Pontianak, Indonesia.
 
 <table>
   <tr>
     <td width="55%" valign="top">
       <ul>
         <li>📝 I keep notes about small tools, clean READMEs and readable diffs</li>
-        <li>💬 Ask me about Kubernetes</li>
+        <li>💬 Ask me about JavaScript</li>
         <li>👯 Open to collaborating on open-source projects</li>
         <li>🚀 Interested in developer tooling and automation</li>
         <li>🌍 Based in Pontianak</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Kubernetes-4ade80?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-        <img src="https://img.shields.io/badge/Helm-4ade80?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
-        <img src="https://img.shields.io/badge/Argo%20CD-4ade80?style=for-the-badge&logoColor=white" alt="Argo CD" />
+        <img src="https://img.shields.io/badge/JavaScript-5ee1be?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/React-5ee1be?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-5ee1be?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -27,15 +27,15 @@ Open-source contributor, coffee drinker, and serial side-project starter — sti
 
 **Currently**
 
-- 🗂️ cleaning up issue backlog
-- 🧊 freezing scope so it ships
-- ☀️ morning build, quiet logs
+- 🎧 one playlist, one long refactor
+- ☕ too many tabs, one window
+- 🗂️ sorting through a pile of open tabs
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/zakipermata85?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/zakipermata85"><img src="https://img.shields.io/badge/GitHub-@zakipermata85-4ade80?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/zakipermata85"><img src="https://img.shields.io/badge/GitHub-@zakipermata85-5ee1be?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Take what is useful, ignore the rest.</sub>
+<sub>Thanks for reading — reach out if you want to collaborate on something small.</sub>
